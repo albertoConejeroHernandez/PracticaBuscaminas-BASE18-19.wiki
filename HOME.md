@@ -9,7 +9,7 @@
 <a href="https://raw.githubusercontent.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/master/Ejemplo%20de%20buscaminas.PNG"><img src="https://raw.githubusercontent.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/master/Ejemplo%20de%20buscaminas.PNG" alt="buscaminas" border="0">
 
 # Contenidos de la Wiki del buscaminas:
-* Manual de usuario
+* [Manual de usuario](https://github.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario-buscaminas)
 * Manual de instalación
 * Mejoras propuestas
 * Pagína web del autor
