@@ -1,9 +1,9 @@
 * Primero debemos expertar el proyecto a un jar
-* Segundo abrir el jar y cargar el juego
+* Segundo abrir el exe, en la pantalla de SmartScreen de windows pulsamos a mas informacion
+* Tercero pulsamos en ejecutar de todas formas
 * A jugar!
 
 Juego en jar
-
 [Buscaminas Jar](https://github.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/raw/master/Buscaminas.jar)
 
 Juego en exe
