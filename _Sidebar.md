@@ -1,0 +1,1 @@
+![mina](https://raw.githubusercontent.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/master/mina.png)
