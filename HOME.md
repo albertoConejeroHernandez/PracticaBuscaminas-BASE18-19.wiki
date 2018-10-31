@@ -5,7 +5,7 @@
 
 
 
-[Ejemplo ejecucion bucaminas](https://github.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/blob/master/Ejemplo%20de%20buscaminas.PNG?raw=true)
+<a href="https://raw.githubusercontent.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/master/Ejemplo%20de%20buscaminas.PNG"><img src="https://raw.githubusercontent.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/master/Ejemplo%20de%20buscaminas.PNG" alt="buscaminas" border="0">
 
 # Contenidos de la Wiki del buscaminas:
 * Manual de usuario
