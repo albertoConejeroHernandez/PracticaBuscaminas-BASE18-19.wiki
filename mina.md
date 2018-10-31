@@ -1,1 +1,1 @@
-![https://github.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/blob/master/mina.png?raw=true](MINA)
+![mina](https://raw.githubusercontent.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/master/mina.png)
