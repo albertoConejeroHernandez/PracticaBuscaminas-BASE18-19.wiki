@@ -1,0 +1,1 @@
+![https://github.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/blob/master/mina.png?raw=true](MINA)
