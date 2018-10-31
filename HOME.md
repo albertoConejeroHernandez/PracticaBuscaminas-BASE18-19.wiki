@@ -10,6 +10,6 @@
 
 # Contenidos de la Wiki del buscaminas:
 * [Manual de usuario](https://github.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario-buscaminas)
-* Manual de instalación
+* [Manual de instalacion](https://github.com/albertoConejeroHernandez/PracticaBuscaminas-BASE18-19/wiki/Manual-de-instalacion-buscaminas)
 * Mejoras propuestas
 * Pagína web del autor
